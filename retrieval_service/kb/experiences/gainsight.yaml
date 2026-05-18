@@ -1,0 +1,130 @@
+company_name: Gainsight
+
+role_title: Associate Software Engineer
+
+employment_type: Full-time
+
+start_date: 2023-08-01
+
+end_date: 2025-07-31
+
+domain: SaaS
+
+location: Hyderabad, India
+
+evidence:
+
+  - type: integration
+
+    description: >
+      Designed and developed backend services supporting Zoom Meetings
+      and Webinar integrations serving more than 10,000 monthly active users.
+
+    metadata:
+
+      technologies:
+        - Java
+        - Spring Boot
+        - PostgreSQL
+        - REST APIs
+
+      concepts:
+        - integrations
+        - backend services
+        - API development
+        - SaaS platforms
+
+      seniority_signals:
+        - ownership
+        - backend engineering
+
+  - type: backend
+
+    description: >
+      Developed a Stripe payment integration microservice using Java and
+      Spring Boot to optimize billing workflows and reduce platform costs.
+
+    metadata:
+
+      technologies:
+        - Java
+        - Spring Boot
+        - Stripe
+        - PostgreSQL
+
+      concepts:
+        - payment systems
+        - microservices
+        - backend architecture
+        - integrations
+
+      seniority_signals:
+        - backend ownership
+        - service development
+
+  - type: distributed_systems
+
+    description: >
+      Implemented an event-driven waitlist allocation service using Kafka
+      to automate user session assignment workflows asynchronously.
+
+    metadata:
+
+      technologies:
+        - Kafka
+        - Java
+        - Spring Boot
+
+      concepts:
+        - event-driven systems
+        - asynchronous processing
+        - distributed systems
+        - workflow automation
+
+      seniority_signals:
+        - distributed systems engineering
+
+  - type: reliability
+
+    description: >
+      Owned production reliability by resolving more than 50 high-impact
+      production incidents using Datadog and Sentry monitoring workflows.
+
+    metadata:
+
+      technologies:
+        - Datadog
+        - Sentry
+        - Java
+
+      concepts:
+        - production debugging
+        - observability
+        - incident response
+        - monitoring
+
+      seniority_signals:
+        - production ownership
+        - operational engineering
+
+  - type: performance
+
+    description: >
+      Improved API latency and production stability under load through
+      backend performance optimization and failure reduction initiatives.
+
+    metadata:
+
+      technologies:
+        - Java
+        - Spring Boot
+        - PostgreSQL
+
+      concepts:
+        - performance optimization
+        - API stability
+        - scalability
+        - backend optimization
+
+      seniority_signals:
+        - performance engineering

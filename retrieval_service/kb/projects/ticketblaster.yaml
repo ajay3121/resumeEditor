@@ -1,0 +1,29 @@
+title: TicketBlaster
+
+github_url: https://github.com/ajay3121
+
+description: >
+  Engineered a high-concurrency ticket booking backend system using
+  Java 21, Spring Boot and Redis-backed distributed locking
+  strategies to prevent race conditions during flash-sale workloads.
+
+metadata:
+
+  technologies:
+    - Java 21
+    - Spring Boot
+    - Redis
+    - PostgreSQL
+    - Docker
+
+  concepts:
+    - distributed locking
+    - concurrency control
+    - high concurrency systems
+    - flash sale systems
+    - backend scalability
+
+  seniority_signals:
+    - distributed systems engineering
+    - architecture
+    - backend ownership

@@ -1,0 +1,122 @@
+company_name: CognitivZen Technologies
+
+role_title: Software Engineer
+
+employment_type: Full-time
+
+start_date: 2026-02-01
+
+end_date: null
+
+domain: SaaS
+
+location: Hyderabad, India
+
+evidence:
+
+  - type: reliability
+
+    description: >
+      Resolved production backend failures and stability issues through
+      structured root-cause analysis and exception-handling improvements.
+
+    metadata:
+
+      technologies:
+        - Java
+        - Spring Boot
+
+      concepts:
+        - production debugging
+        - root cause analysis
+        - backend stability
+        - exception handling
+
+      seniority_signals:
+        - operational ownership
+
+  - type: performance
+
+    description: >
+      Reduced backend API response latency from 500ms to 200ms through
+      SQL query optimization and Redis caching improvements.
+
+    metadata:
+
+      technologies:
+        - Java
+        - Redis
+        - PostgreSQL
+
+      concepts:
+        - caching
+        - query optimization
+        - backend performance
+        - latency optimization
+
+      seniority_signals:
+        - performance engineering
+
+  - type: performance
+
+    description: >
+      Improved PostgreSQL database efficiency by optimizing SQL queries
+      and refining indexing strategies for backend workloads.
+
+    metadata:
+
+      technologies:
+        - PostgreSQL
+        - SQL
+
+      concepts:
+        - indexing
+        - query optimization
+        - database performance
+        - relational databases
+
+      seniority_signals:
+        - database engineering
+
+  - type: architecture
+
+    description: >
+      Refactored legacy backend business workflows into modular service
+      layers to improve maintainability and code organization.
+
+    metadata:
+
+      technologies:
+        - Java
+        - Spring Boot
+
+      concepts:
+        - service-oriented architecture
+        - modularization
+        - backend refactoring
+        - maintainability
+
+      seniority_signals:
+        - architecture
+        - backend ownership
+
+  - type: observability
+
+    description: >
+      Enhanced production observability through structured logging and
+      monitoring workflow improvements across backend services.
+
+    metadata:
+
+      technologies:
+        - Java
+        - Logging Frameworks
+
+      concepts:
+        - observability
+        - structured logging
+        - monitoring
+        - production systems
+
+      seniority_signals:
+        - operational engineering

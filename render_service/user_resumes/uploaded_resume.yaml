@@ -1,0 +1,79 @@
+cv:
+  name: Ajay Mali
+  headline: "Backend Software Engineer - Java, Spring Boot, Distributed Systems"
+  email: mali.ajay0201@gmail.com
+  phone: "+91-6302709626"
+  social_networks:
+    - network: LinkedIn
+      username: ajay-mali-047bb220a
+    - network: GitHub
+      username: ajay3121
+
+  sections:
+    experience:
+      - company: CognitivZen Technologies
+        position: Software Engineer
+        location: Hyderabad, India
+        start_date: 2026-02
+        end_date: present
+        summary: "**Tech Stack:** Java, Spring Boot, PostgreSQL, Redis, Docker, REST APIs, JUnit"
+        highlights:
+          - "Resolved production bugs and backend stability issues through structured root-cause analysis and improved exception handling."
+          - "Reduced response times of APIs from 500ms to 200ms through query optimization and Redis caching."
+          - "Improved database efficiency by optimizing SQL queries and refining indexing strategies."
+          - "Refactored legacy business workflows into modular service layers to improve maintainability."
+          - "Enhanced production observability through structured logging and monitoring improvements."
+
+      - company: Gainsight
+        position: Associate Software Engineer
+        location: Hyderabad, India
+        start_date: 2023-08
+        end_date: 2025-07
+        summary: "**Tech Stack:** Java, Spring Boot, Hibernate, Kafka, Redis, Docker, PostgreSQL, JUnit"
+        highlights:
+          - "Designed backend services for Zoom Meetings and Webinars supporting over 10,000 monthly active users."
+          - "Developed a Stripe payment integration microservice using Java and Spring Boot, reducing platform costs."
+          - "Implemented an event-driven Waitlist service using Kafka to automate session allocation."
+          - "Owned production reliability by resolving more than 50 high-impact incidents using Datadog and Sentry."
+          - "Improved API stability and latency under load, reducing failure rates by 12 percent."
+
+    skills:
+      - label: Languages
+        details: Java(21), Python, JavaScript, SQL
+      - label: Frameworks
+        details: Spring Boot, Spring Security, Hibernate, JPA, React
+      - label: Data Systems & Cloud
+        details: PostgreSQL, Redis, Apache Kafka, AWS (EKS, ECS), Docker.
+      - label: Tools & Observability
+        details: Grafana, Prometheus, Git, Postman, Jira, Agile
+
+    projects:
+      - name: TicketBlaster – High-Concurrency Ticket Booking System
+        highlights:
+          - "Engineered a high-throughput backend using Java 21, Spring Boot, and Bucket4j, utilizing advanced locking strategies (Optimistic, Pessimistic, Distributed) via Redis and PostgreSQL to eliminate race conditions during flash sales."
+          - "Established a robust production pipeline by containerizing with Docker and automating GitHub Actions, ensuring reliability through comprehensive unit and load testing using Testcontainers and K6."
+
+    education:
+      - institution: JNTUH University College of Engineering
+        area: Electronics and Communication Engineering
+        degree: B.Tech
+        end_date: 2023-05
+        highlights:
+          - "CGPA: 8.5"
+
+      - institution: Government Polytechnic Warangal
+        area: Electronics and Communication Engineering
+        degree: Diploma
+        end_date: 2020-05
+        highlights:
+          - "Percentage: 93%"
+
+    problem_solving:
+      - "Solved more than 300 algorithmic problems on LeetCode covering data structures and concurrency."
+design:
+  theme: sb2nov
+  page:
+    show_top_note: false
+    top_margin: 1.2cm  # <-- Reduce this value (e.g., to 1cm or 0.8cm) to move your name higher
+#  header:
+#    space_below_name: 0.15cm # Keeps the headline close to your name
